@@ -1,8 +1,8 @@
 To use the OpenDXL Python Client the following prerequisites must be satisfied:
 
 * One or more DXL Brokers:
-  * [OpenDXL Broker](https://github.com/opendxl/opendxl-broker)
-  * DXL Brokers (3.0.1 or later) deployed within an ePO managed environment
+ * [OpenDXL Broker](https://github.com/opendxl/opendxl-broker)
+ * DXL Brokers (3.0.1 or later) deployed within an ePO managed environment
 * Python 2.7.9 or higher in the Python 2.x series or Python 3.4.0 or higher
   in the Python 3.x series installed within a Windows or Linux environment.
 * PIP (Included with Python 2.7.9 and later) - PIP is the preferred way to install the OpenDXL Python DXL Client, but is not required (a setup.py install can be used as an alternative).
